@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu To-Do List</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+
+  <body class="bg-bg-base text-brand-primary min-h-screen flex">
+
+    <!-- Sidebar -->
+    <aside class="bg-bg-surface w-64 p-6 flex flex-col justify-between">
+    </aside>
+
+    <!-- Board -->
+    <main class="flex-1 p-8 flex gap-5 overflow-x-auto">
+
+      <!-- TO DO -->
+      <section
+        class="kanban-column bg-bg-surface p-4 rounded-xl flex flex-col gap-5 w-72 h-fit"
+        data-column="todo"
+      >
+
+        <!-- Header -->
+        <header class="flex items-center gap-2">
+
+          <h2 class="font-semibold text-text-primary px-2">
+            TO DO
+          </h2>
+
+          <button
+            class="ml-auto text-slate-500 hover:text-text-primary font-semibold text-xl cursor-pointer hover:scale-110 transition"
+          >
+            +
+          </button>
+
+        </header>
+
+        <!-- Dropzone -->
+        <ul class="kanban-dropzone flex flex-col gap-3 min-h-32">
+
+          <!-- Card -->
+          <li
+            class="kanban-card"
+            draggable="true"
+            data-id="1"
+          >
+
+            <article class="bg-teal-200 p-4 rounded-2xl flex flex-col gap-3">
+
+              <div class="flex gap-2">
+
+                <p class="text-black/90 leading-5 flex-1">
+                  Lorem ipsum dolor sit amet consectetur.
+                </p>
+
+                <button
+                  class="text-black/90 cursor-pointer text-xl mt-1"
+                >
+                  <i class="far fa-bell"></i>
+                </button>
+
+              </div>
+
+              <span
+                class="bg-black/10 text-black/90 rounded-full font-semibold w-fit text-xs px-3.5 py-1.5"
+              >
+                HIGH
+              </span>
+
+            </article>
+
+          </li>
+
+        </ul>
+
+      </section>
+
+      <!-- DOING -->
+      <section
+        class="kanban-column bg-bg-surface p-4 rounded-xl flex flex-col gap-5 w-72 h-fit"
+        data-column="doing"
+      >
+
+        <!-- Header -->
+        <header class="flex items-center gap-2">
+
+          <h2 class="font-semibold text-text-primary px-2">
+            DOING
+          </h2>
+
+          <button
+            class="ml-auto text-slate-500 hover:text-text-primary font-semibold text-xl cursor-pointer hover:scale-110 transition"
+          >
+            +
+          </button>
+
+        </header>
+
+        <!-- Dropzone -->
+        <ul class="kanban-dropzone flex flex-col gap-3 min-h-32">
+
+          <!-- Card -->
+          <li
+            class="kanban-card"
+            draggable="true"
+            data-id="2"
+          >
+
+            <article class="bg-teal-200 p-4 rounded-2xl flex flex-col gap-3">
+
+              <div class="flex gap-2">
+
+                <p class="text-black/90 leading-5 flex-1">
+                  Lorem ipsum dolor sit amet consectetur.
+                </p>
+
+                <button
+                  class="text-black/90 cursor-pointer text-xl mt-1"
+                >
+                  <i class="far fa-bell"></i>
+                </button>
+
+              </div>
+
+              <span
+                class="bg-black/10 text-black/90 rounded-full font-semibold w-fit text-xs px-3.5 py-1.5"
+              >
+                HIGH
+              </span>
+
+            </article>
+
+          </li>
+
+        </ul>
+
+      </section>
+
+      <!-- DONE -->
+      <section
+        class="kanban-column bg-bg-surface p-4 rounded-xl flex flex-col gap-5 w-72 h-fit"
+        data-column="done"
+      >
+
+        <!-- Header -->
+        <header class="flex items-center gap-2">
+
+          <h2 class="font-semibold text-text-primary px-2">
+            DONE
+          </h2>
+
+          <button
+            class="ml-auto text-slate-500 hover:text-text-primary font-semibold text-xl cursor-pointer hover:scale-110 transition"
+          >
+            +
+          </button>
+
+        </header>
+
+        <!-- Dropzone -->
+        <ul class="kanban-dropzone flex flex-col gap-3 min-h-32">
+
+          <!-- Card -->
+          <li
+            class="kanban-card"
+            draggable="true"
+            data-id="3"
+          >
+
+            <article class="bg-teal-200 p-4 rounded-2xl flex flex-col gap-3">
+
+              <div class="flex gap-2">
+
+                <p class="text-black/90 leading-5 flex-1">
+                  Lorem ipsum dolor sit amet consectetur.
+                </p>
+
+                <button
+                  class="text-black/90 cursor-pointer text-xl mt-1"
+                >
+                  <i class="far fa-bell"></i>
+                </button>
+
+              </div>
+
+              <span
+                class="bg-black/10 text-black/90 rounded-full font-semibold w-fit text-xs px-3.5 py-1.5"
+              >
+                HIGH
+              </span>
+
+            </article>
+
+          </li>
+
+        </ul>
+
+      </section>
+
+    </main>
+
+    <script type="module" src="src/main.js"></script>
+
+  </body>
+</html>
